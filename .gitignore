@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS system files
+.DS_Store
+__MACOSX/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+*.tmp
